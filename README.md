@@ -1,4 +1,4 @@
-# vpndetection-io
+# VPNDetection
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vpndetection-io is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://vpndetection.io/
+VPNDetection provides a comprehensive API service that classifies any IP address as VPN, residential proxy, hosting server, Tor node, CDN, relay, or public proxy, and supplies operator details. The platform offers extensive databases, bulk lookup tools, CLI, MCP integration, and SDKs across multiple languages, enabling developers and enterprises to detect and mitigate VPN and proxy traffic in real time. It supports free API keys for limited use and paid plans for unlimited lookups, with daily updated data covering millions of IPs.
+
+**Areas:** VPN · IP · Security · Data · Detection
+
+## VPNDetection on APIs.io
+
+Everything profiled for VPNDetection is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vpndetection-io/](https://apis.io/providers/vpndetection-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [VPNDetection Account API](https://apis.io/apis/vpndetection-io/vpndetection-io-account-api/) — Who the credential belongs to, and what it may do.
+- [VPNDetection API keys API](https://apis.io/apis/vpndetection-io/vpndetection-io-api-keys-api/) — Creating, listing and rotating credentials.
+- [VPNDetection Authorization API](https://apis.io/apis/vpndetection-io/vpndetection-io-authorization-api/) — Obtaining and revoking tokens.
+- [VPNDetection Database API](https://apis.io/apis/vpndetection-io/vpndetection-io-database-api/) — List and download the licensed databases.
+- [VPNDetection Entitlement API](https://apis.io/apis/vpndetection-io/vpndetection-io-entitlement-api/) — What your key may spend, and what it has.
+- [VPNDetection Lookup API](https://apis.io/apis/vpndetection-io/vpndetection-io-lookup-api/) — Classify an IP address.
+- [VPNDetection Organization API](https://apis.io/apis/vpndetection-io/vpndetection-io-organization-api/) — The organization it is scoped to.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Vpndetection Io Webhooks](https://apis.io/asyncapis/vpndetection-io/vpndetection-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VPNDetection Agentic Access](https://apis.io/agentic-access/vpndetection-io/vpndetection-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Database](https://apis.io/schemas/vpndetection-io/vpndetection-io-database/)
+- [DatabaseMetadata](https://apis.io/schemas/vpndetection-io/vpndetection-io-database-metadata/)
+- [Download](https://apis.io/schemas/vpndetection-io/vpndetection-io-download/)
+- [LookupResponse](https://apis.io/schemas/vpndetection-io/vpndetection-io-lookup-response/)
+- [OauthMetadata](https://apis.io/schemas/vpndetection-io/vpndetection-io-oauth-metadata/)
+- [TokenResponse](https://apis.io/schemas/vpndetection-io/vpndetection-io-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vpndetection Io Context](https://apis.io/jsonld/vpndetection-io/vpndetection-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VPNDetection API Rules](https://apis.io/rules/vpndetection-io/vpndetection-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VPNDetection Authentication](https://apis.io/security/vpndetection-io/vpndetection-io-authentication/)
+- [VPNDetection Domain Security](https://apis.io/security/vpndetection-io/vpndetection-io-domain-security/)
+- [VPNDetection Vulnerability Disclosure](https://apis.io/security/vpndetection-io/vpndetection-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VPNDetection Plans Pricing](https://apis.io/plans/vpndetection-io/vpndetection-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vpndetection.io/)
+- [Documentation](https://docs.vpndetection.io/)
+- [API reference](https://vpndetection.io/api)
+- [Pricing](https://vpndetection.io/pricing)
+- [Changelog](https://github.com/vpndetection-io/cli/releases)
+- [Blog](https://vpndetection.io/blog)
+- [Security](https://vpndetection.io/aup)
+- [Terms of service](https://vpndetection.io/terms)
+- [Privacy policy](https://vpndetection.io/privacy)
+- [GitHub](https://github.com/vpndetection-io)
+
+## API Evangelist rating
+
+**Kin Score 63.1** — strong · rubric 0.28.0 · scored 2026-11-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 67.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 59.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vpndetection-io/](https://apis.io/providers/vpndetection-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VPNDetection: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vpndetection-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
