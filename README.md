@@ -135,12 +135,19 @@ Published plans, tiers and prices.
 
 - [VPNDetection Plans Pricing](https://apis.io/plans/vpndetection-io/vpndetection-io-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [VPNDetection Rate Limits](https://apis.io/rate-limits/vpndetection-io/vpndetection-io-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://vpndetection.io/)
 - [Documentation](https://docs.vpndetection.io/)
+- [Getting started](https://docs.vpndetection.io/get-started/first-lookup.mdx)
 - [API reference](https://vpndetection.io/api)
 - [Pricing](https://vpndetection.io/pricing)
 - [Changelog](https://github.com/vpndetection-io/cli/releases)
@@ -152,7 +159,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.1** — strong · rubric 0.28.0 · scored 2026-11-14
+**Kin Score 65.5** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
@@ -160,10 +167,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 67.4 |
 | Contract governance | 79.1 |
 | Operational transparency | 35.7 |
-| Developer ergonomics | 51.7 |
+| Developer ergonomics | 63.6 |
 | Access clarity | 59.1 |
 
-**Agent readiness 59.0** — agent-ready (gated down from agent-native)
+**Agent readiness 61.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,7 +185,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | verified |
 | Event Surface Described | unknown |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
